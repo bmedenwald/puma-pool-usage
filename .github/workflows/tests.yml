@@ -3,7 +3,7 @@ name: tests
 on:
   pull_request:
   push:
-    branches: [ master ]
+    branches: [ main ]
   workflow_call:
 
 jobs:
@@ -24,7 +24,7 @@ jobs:
 
       - name: Appraisal Install
         run: bundle exec appraisal install
-    
+
       - name: Rubocop
         run: bundle exec rubocop
 
